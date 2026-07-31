@@ -428,9 +428,9 @@ This project is licensed under the MIT License.
 
 MCA | AI & Data Science Enthusiast
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/Sakshi-Srivastava19
 
-LinkedIn: https://linkedin.com/in/YOUR_PROFILE
+LinkedIn: https://www.linkedin.com/in/sakshi-srivastava-59a3b3313/
 
 ---
 

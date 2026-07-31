@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Chatbot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+  <!-- This page is a demo host page. In production, you would embed
+       the widget markup below (or the compiled widget script) into
+       the client's actual website. -->
+  <main class="demo-page">
+    <div class="demo-page__content">
+      <h1>Welcome to the Demo Website</h1>
+      <p>This page hosts the AI chatbot widget. Look for the floating
+         chat button in the bottom-right corner.</p>
+    </div>
+  </main>
+
+  <!-- Chatbot Widget -->
+  <div id="chatbot-root">
+
+    <button id="chat-toggle-btn" class="chat-toggle-btn" aria-label="Open chat">
+      <span id="chat-toggle-icon">💬</span>
+    </button>
+
+    <div id="chat-window" class="chat-window chat-window--hidden">
+
+      <header class="chat-header">
+        <img id="chat-logo" class="chat-header__logo" src="/static/images/logo.png" alt="Logo" onerror="this.style.display='none'">
+        <div class="chat-header__info">
+          <div id="chat-bot-name" class="chat-header__name">Assistant</div>
+          <div class="chat-header__status">
+            <span class="status-dot"></span> Online
+          </div>
+        </div>
+        <button id="chat-close-btn" class="chat-close-btn" aria-label="Close chat">&times;</button>
+      </header>
+
+      <div id="chat-messages" class="chat-messages"></div>
+
+      <div id="typing-indicator" class="typing-indicator typing-indicator--hidden">
+        <span></span><span></span><span></span>
+      </div>
+
+      <form id="chat-form" class="chat-input-area">
+        <input
+          id="chat-input"
+          type="text"
+          placeholder="Type your message..."
+          autocomplete="off"
+          maxlength="1000"
+        />
+        <button type="submit" id="chat-send-btn" class="chat-send-btn" aria-label="Send">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+          </svg>
+        </button>
+      </form>
+
+      <footer id="chat-footer" class="chat-footer">Powered by AI</footer>
+    </div>
+  </div>
+
+  <script src="/static/js/chat.js"></script>
+</body>
+</html>

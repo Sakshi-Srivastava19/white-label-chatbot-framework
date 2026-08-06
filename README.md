@@ -39,7 +39,16 @@ The chatbot dynamically loads the selected company's configuration using the `CO
 
 ---
 
-# Live -  https://white-label-chatbot-framework.onrender.com
+# 🌐 Live Demo
+
+🚀 **Deployed Application**
+
+🔗 https://white-label-chatbot-framework.onrender.com
+
+
+The chatbot is deployed on cloud infrastructure and dynamically serves company-specific AI assistants based on configuration.
+
+---
 
 # 🏗️ Architecture
 
@@ -83,6 +92,7 @@ chatbot-template/
 │── config.py
 │── requirements.txt
 │── .env.example
+│── .python-version
 
 ├── chatbot/
 │   ├── ai_provider.py
